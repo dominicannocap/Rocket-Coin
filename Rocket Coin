@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rocket Coin (RKT) — To the Moon 🚀</title>
+  <meta name="description" content="Rocket Coin (RKT) — Meme-driven crypto. NFT drops, staking, and burn mechanics. Join the mission." />
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Rocket Coin (RKT) — To the Moon 🚀" />
+  <meta property="og:description" content="Meme-fueled crypto launching soon. NFTs, staking, burns. Join the mission!" />
+  <meta property="og:image" content="REPLACE_WITH_SOCIAL_IMAGE_URL" />
+  <meta property="og:type" content="website" />
+  <!-- Fallback favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+  <style>
+    /* SIMPLE, CLEAN CSS - responsive */
+    :root{
+      --bg:#07071a;
+      --card:#0f1124;
+      --accent:#7b61ff;
+      --accent-2:#ffd166;
+      --muted:#9aa0c7;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,var(--bg),#0b0b12);color:#eaf0ff;-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4fc3f7);display:flex;align-items:center;justify-content:center;font-size:22px}
+    nav a{color:var(--muted);margin-left:16px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;box-shadow:0 6px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+    h1{font-size:34px;margin:0 0 10px;line-height:1.02}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{background:var(--accent);color:#071028;padding:12px 16px;border-radius:10px;border:none;font-weight:700;cursor:pointer;box-shadow:0 6px 16px rgba(123,97,255,0.18)}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent-2);font-weight:700}
+    .aside{display:flex;flex-direction:column;gap:12px}
+    .countdown{font-size:28px;font-weight:800;text-align:center;background:linear-gradient(90deg,#0f1724,#151426);padding:18px;border-radius:12px}
+    .small{font-size:13px;color:var(--muted)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .stat{background:var(--glass);padding:12px;border-radius:10px;text-align:center}
+    section{margin-top:22px}
+    .tokenomics{display:flex;gap:18px;flex-wrap:wrap}
+    .tokenomics .col{flex:1;min-width:280px}
+    ul{padding-left:18px}
+    footer{margin-top:30px;padding:22px 0;color:var(--muted);text-align:center;font-size:13px}
+    .socials a{margin-right:12px;color:var(--muted);text-decoration:none}
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">RKT</div>
+        <div>
+          <div style="font-weight:800">Rocket Coin</div>
+          <div style="font-size:12px;color:var(--muted)">Meme-driven crypto • Moon mission</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#staking">Staking</a>
+        <a href="#nft">NFTs</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div>
+        <div class="card">
+          <h1>Rocket Coin (RKT) — <span style="color:var(--accent-2)">To the Moon</span></h1>
+          <p class="lead">Meme-powered, deflationary token with gamified staking and exclusive NFT drops. Únete a la misión — early hodlers get Moon Key NFTs.</p>
+
+          <div class="cta-row">
+            <button class="btn" id="connectWalletBtn">Conectar Wallet</button>
+            <button class="btn ghost" id="buyBtn" onclick="window.open('REPLACE_BUY_URL','_blank')">Comprar RKT</button>
+            <a class="btn" href="REPLACE_DISCORD" target="_blank" style="background:#2d2b45;color:#fff">Unirse a Discord</a>
+          </div>
+
+          <div style="margin-top:14px">
+            <div class="small">Suministro total: <strong id="supply">21,000,000 RKT</strong> • Contrato: <a href="#" id="contractLink" style="color:var(--accent-2)">REPLACE_CONTRACT</a></div>
+          </div>
+        </div>
+
+        <section id="tokenomics" class="card" style="margin-top:16px">
+          <h3 style="margin:0 0 8px">Tokenomics</h3>
+          <div class="tokenomics">
+            <div class="col">
+              <ul>
+                <li><strong>Total supply:</strong> 21,000,000 RKT</li>
+                <li><strong>Presale:</strong> 10% (planeado)</li>
+                <li><strong>Liquidity:</strong> 30%</li>
+                <li><strong>Team & Dev:</strong> 10% (vesting)</li>
+                <li><strong>Rewards / Staking:</strong> 20%</li>
+              </ul>
+            </div>
+            <div class="col">
+              <h4 style="margin-top:0">Mechanics</h4>
+              <ul>
+                <li>Quema semanal: % de transacciones quemadas</li>
+                <li>Micro-rewards por compartir: social-referral pool</li>
+                <li>Moon Vault: desbloqueo en hit price (configurable)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="staking" class="card">
+          <h3 style="margin:0 0 8px">Staking — Cómo funciona</h3>
+          <ol style="margin:0 0 10px">
+            <li>Conecta tu wallet</li>
+            <li>Deposita RKT en el smart contract de staking</li>
+            <li>Recibe recompensas programadas y chance a Moon Key NFT</li>
+          </ol>
+          <p class="small">* Este sitio muestra un ejemplo de interacción con wallet (solo lectura / demo). Para funciones de deposit/withdraw necesitas integrar el smart contract real y firmar transacciones.</p>
+          <div style="display:flex;gap:12px;margin-top:8px">
+            <button class="btn" onclick="alert('Demo: staking flow needs contract & backend')">Stake (Demo)</button>
+            <button class="btn ghost" onclick="window.open('REPLACE_STAKING_DOCS','_blank')">Docs del Staking</button>
+          </div>
+        </section>
+
+        <section id="nft" class="card">
+          <h3 style="margin:0 0 8px">Moon Key NFTs</h3>
+          <p class="small">Drops exclusivos para holders y participantes de retos. Los NFTs desbloquean perks: airdrops, acceso VIP y sorteos de premios reales.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <div style="background:linear-gradient(90deg,#121025,#1b1630);padding:12px;border-radius:10px;min-width:120px">NFT #001<br><small class="small">Rare</small></div>
+            <div style="background:linear-gradient(90deg,#121025,#1b1630);padding:12px;border-radius:10px;min-width:120px">NFT #042<br><small class="small">Epic</small></div>
+            <div style="background:linear-gradient(90deg,#121025,#1b1630);padding:12px;border-radius:10px;min-width:120px">NFT #128<br><small class="small">Legendary</small></div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="aside">
+        <div class="card countdown">
+          <div style="font-size:12px;color:var(--muted)">Cuenta regresiva</div>
+          <div id="countdownTimer">-- : -- : -- : --</div>
+          <div class="small" style="margin-top:8px">Lanzamiento: REPLACE_LAUNCH_DATE (UTC)</div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:800">Highlights</div>
+          <div class="grid-3" style="margin-top:12px">
+            <div class="stat"><div style="font-size:18px">21M</div><div class="small">Supply</div></div>
+            <div class="stat"><div style="font-size:18px">⚡</div><div class="small">Deflationary</div></div>
+            <div class="stat"><div style="font-size:18px">🎁</div><div class="small">NFTs</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:800;margin-bottom:8px">Síguenos</div>
+          <div class="socials">
+            <a href="REPLACE_TWITTER" target="_blank">Twitter</a><br>
+            <a href="REPLACE_TELEGRAM" target="_blank">Telegram</a><br>
+            <a href="REPLACE_INSTAGRAM" target="_blank">Instagram</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="card" id="roadmap">
+      <h3>Roadmap</h3>
+      <ol>
+        <li>Phase 1 — Teasing & Community (Done)</li>
+        <li>Phase 2 — Presale & Launch</li>
+        <li>Phase 3 — NFT drops & partnerships</li>
+        <li>Phase 4 — Exchange listings & real-world rewards</li>
+      </ol>
+    </section>
+
+    <footer>
+      <div class="small">© <strong>Rocket Coin</strong> — Este sitio es una landing demo. No es asesoría financiera. Asegúrate de cumplir leyes locales y regulaciones al lanzar tokens.</div>
+    </footer>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers/dist/ethers.min.js"></script>
+  <script>
+    /***** CONFIG - reemplaza estos valores *****/
+    const CONFIG = {
+      LAUNCH_DATE_UTC: '2025-10-01T00:00:00Z', // REPLACE_LAUNCH_DATE
+      CONTRACT_ADDRESS: '0xREPLACE_CONTRACT_ADDRESS',
+      BLOCK_EXPLORER_PREFIX: 'https://etherscan.io/address/',
+      BUY_URL: 'REPLACE_BUY_URL',
+    };
+    /********************************************/
+
+    // Countdown
+    (function countdownInit(){
+      const el = document.getElementById('countdownTimer');
+      function update(){
+        const now = new Date();
+        const target = new Date(CONFIG.LAUNCH_DATE_UTC);
+        let diff = Math.max(0, Math.floor((target - now)/1000));
+        const days = Math.floor(diff / 86400); diff -= days*86400;
+        const hrs = Math.floor(diff / 3600); diff -= hrs*3600;
+        const mins = Math.floor(diff / 60); const secs = diff - mins*60;
+        el.textContent = `${String(days).padStart(2,'0')}d : ${String(hrs).padStart(2,'0')}h : ${String(mins).padStart(2,'0')}m : ${String(secs).padStart(2,'0')}s`;
+      }
+      update(); setInterval(update, 1000);
+      // set contract link
+      document.getElementById('contractLink').textContent = CONFIG.CONTRACT_ADDRESS;
+      document.getElementById('contractLink').href = CONFIG.BLOCK_EXPLORER_PREFIX + CONFIG.CONTRACT_ADDRESS;
+      // buy btn
+      document.getElementById('buyBtn').onclick = ()=> window.open(CONFIG.BUY_URL, '_blank');
+    })();
+
+    // Wallet connect (Metamask) - lectura demo
+    (function walletDemo(){
+      const btn = document.getElementById('connectWalletBtn');
+      async function connect(){
+        if(!window.ethereum){
+          alert('No wallet detected. Instala MetaMask u otra wallet compatible.');
+          return;
+        }
+        try{
+          await window.ethereum.request({ method: 'eth_requestAccounts' });
+          const provider = new ethers.providers.Web3Provider(window.ethereum);
+          const signer = provider.getSigner();
+          const address = await signer.getAddress();
+          btn.textContent = address.slice(0,6) + '…' + address.slice(-4);
+          btn.style.background = '#2ad58a';
+          // Demo: leer balance en token (necesita ABI y contrato)
+          // const abi = [ "function balanceOf(address) view returns (uint256)" ];
+          // const token = new ethers.Contract(CONFIG.CONTRACT_ADDRESS, abi, provider);
+          // const bal = await token.balanceOf(address);
+          // console.log("Token balance:", bal.toString());
+        }catch(err){
+          console.error(err);
+          alert('Conexión fallida: ' + (err.message || err));
+        }
+      }
+      btn.addEventListener('click', connect);
+    })();
+
+    // Accessibility & small UX: open social links in new tab already handled in HTML.
+  </script>
+</body>
+</html>
